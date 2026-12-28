@@ -1,0 +1,11 @@
+{
+  "name": "Daily Notes",
+  "version": "0.1.0",
+  "category": "extension",
+  "description": "Open today's, yesterday's, tomorrow's or any date's journal note, and jump between existing daily notes like org-roam-dailies.",
+  "keywords": ["daily", "journal", "dailies", "date", "org-roam"],
+  "source": {
+    "type": "git",
+    "repo": "https://github.com/harshvardhan0maurya/orgnote-dailies"
+  }
+}
