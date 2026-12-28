@@ -27,12 +27,26 @@ already exist.
 
 ## Install
 
-In OrgNote: Settings → Extensions → Install from Git, and use this
-repository's URL:
+The "Extensions" entry under System Settings only lets you add an
+extension *registry* URL — it is not the installer. To install a single
+extension directly:
 
-```
-https://github.com/harshvardhan0maurya/orgnote-dailies
-```
+1. Open the command palette (`Ctrl/Cmd+P`) and run **"open extensions
+   manager"**.
+2. At the bottom of that dialog, click **"Install from URL"**.
+3. Paste this repository's URL:
+
+   ```
+   https://github.com/harshvardhan0maurya/orgnote-dailies
+   ```
+
+Installing from a Git URL runs entirely in the browser and needs GitHub's
+git-over-HTTPS endpoint to respond with CORS headers, which it does not by
+default — if the install silently fails with a "Git network error", your
+OrgNote instance needs a CORS proxy configured (or use a build that isn't
+browser-sandboxed, e.g. Electron). As a network-free alternative, click
+**"Import extension"** in the same dialog and upload `dist/index.js` from
+a local clone of this repo directly.
 
 ## Development
 
